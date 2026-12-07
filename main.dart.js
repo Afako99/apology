@@ -1710,10 +1710,10 @@ return s},
 a89(a){var s=!1
 if($.af().gbf()===B.P||$.af().gbf()===B.aj)if(a!=null)s=a===".SF Pro Text"||a===".SF Pro Display"||a===".SF UI Text"||a===".SF UI Display"
 return s},
-adj(){if(A.ael())return B.jV
+adj(){if(A.ael())return B.jW
 if($.af().gbf()===B.P||$.af().gbf()===B.aj)return B.An
 throw A.f(A.ah("Should only be called on Mac or iOS."))},
-apJ(){if(A.ael())return B.jV
+apJ(){if(A.ael())return B.jW
 if($.af().gbf()===B.P||$.af().gbf()===B.aj)return A.adj()
 return B.Al},
 ae0(a,b){var s,r,q,p,o=new A.bO("")
@@ -10478,8 +10478,8 @@ break
 case 4:s=l.a
 s===$&&A.b()
 s=A.aF(s,200)
-r=A.aF(A.Nx(l,B.jW,B.Ap),24)
-q=A.aF(A.Nx(l,B.jW,B.AP),32)
+r=A.aF(A.Nx(l,B.jX,B.Ap),24)
+q=A.aF(A.Nx(l,B.jX,B.AP),32)
 p=A.aF(l.a,10)
 o=A.aF(l.a,12)
 l.d===$&&A.b()
@@ -10489,8 +10489,8 @@ break
 case 5:s=l.a
 s===$&&A.b()
 s=A.aF(A.rd(s+240),40)
-r=A.aF(A.Nx(l,B.jY,B.Bi),24)
-q=A.aF(A.Nx(l,B.jY,B.Bj),32)
+r=A.aF(A.Nx(l,B.jZ,B.Bi),24)
+q=A.aF(A.Nx(l,B.jZ,B.Bj),32)
 p=A.aF(l.a+15,8)
 o=A.aF(l.a+15,12)
 l.d===$&&A.b()
@@ -10813,7 +10813,7 @@ aao(a,b,c){if(b!=null&&!b.j(0,B.at))return A.aiv(b.t1(A.aji(c)),a)
 return a},
 aji(a){var s,r,q,p,o,n
 if(a<0)return 0
-for(s=0;r=B.jX[s],q=r.a,a>=q;){if(a===q||s+1===6)return r.b;++s}p=B.jX[s-1]
+for(s=0;r=B.jY[s],q=r.a,a>=q;){if(a===q||s+1===6)return r.b;++s}p=B.jY[s-1]
 o=p.a
 n=p.b
 return n+(a-o)/(q-o)*(r.b-n)},
@@ -58917,7 +58917,7 @@ s=A.LA(24)
 r=new A.cy(B.xR,1.5,B.N,-1)
 q=A.d([new A.fH(2,B.iu,A.dT(56,B.e2.ac()>>>16&255,B.e2.ac()>>>8&255,B.e2.ac()&255),B.l,28)],t.xq)
 p=A.LA(24)
-o=B.k_[n.r]
+o=B.jV[n.r]
 return new A.ti(A.aaD(B.dJ,A.a6c(m,A.alY(new A.j1(B.yw,new A.yx(B.eS,B.oV,B.oW,B.ca,m,B.MR,m,0,A.d([k,A.aaD(m,new A.p2(A.a6c(m,A.a9S(p,new A.qE(A.alU(m,m,new A.pd(o,m,m),!1),new A.a1Y(n),B.vF,m)),m,new A.fG(m,m,new A.cH(r,r,r,r),s,q,m,B.bX),l,new A.jl(j,t.p3),m,m,l),B.yn,new A.a1Z(),m),B.dC,!1,m,m,m,m,m,m,m,m,m,m,m,m,m,n.gWq(),m,m,m),B.Ed],t.nA),m),m),!0),m,B.vE,1/0,m,m,m,1/0),B.dC,!1,m,m,m,m,m,m,m,m,m,m,m,m,m,new A.a2_(n),m,m,m),m)}}
 A.a21.prototype={
 $1(a){var s=this.a
@@ -58944,7 +58944,7 @@ return A.zx(A.Wl(a,new A.aD(b,new A.aI(0.96,1,s),s.h("aD<au.T>"))),null,b)},
 $S:380}
 A.a1Y.prototype={
 $3(a,b,c){var s=null
-return A.a6c(B.b_,new A.nE("G\xf6rsel bulunamad\u0131:\n"+B.k_[this.a.r],s,B.HS,B.bh,s),B.xv,s,s,s,s,B.yv,s)},
+return A.a6c(B.b_,new A.nE("G\xf6rsel bulunamad\u0131:\n"+B.jV[this.a.r],s,B.HS,B.bh,s),B.xv,s,s,s,s,B.yv,s)},
 $S:381}
 A.wW.prototype={
 m(){var s=this,r=s.dJ$
@@ -61610,6 +61610,7 @@ B.AB=s([0.41233895,0.35762064,0.18051042],t.n)
 B.Aq=s([0.2126,0.7152,0.0722],t.n)
 B.Bm=s([0.01932141,0.11916382,0.95034478],t.n)
 B.A7=s([B.AB,B.Aq,B.Bm],t.gg)
+B.jV=s(["assets/resim5.jpg","assets/resim2.jpg","assets/resim1.jpg","assets/resim3.jpg","assets/resim4.jpeg"],t.s)
 B.A9=s([0,4,12,1,5,13,3,7,15],t.t)
 B.aF=new A.ib(0,"left")
 B.bQ=new A.ib(1,"right")
@@ -61621,21 +61622,20 @@ B.Aj=s([B.aF,B.bQ,B.bh,B.cU,B.bi,B.eu],A.aa("v<ib>"))
 B.Al=s(["Arial"],t.s)
 B.Am=s([B.eM,B.eN],A.aa("v<pb>"))
 B.An=s(["-apple-system","BlinkMacSystemFont"],t.s)
-B.jV=s(["BlinkMacSystemFont"],t.s)
+B.jW=s(["BlinkMacSystemFont"],t.s)
 B.Ap=s([18,15,10,12,15,18,15,12,12],t.n)
 B.Ar=s(["Noto Color Emoji","Noto Sans Symbols","Noto Sans SC","Noto Sans TC","Noto Sans HK","Noto Sans JP","Noto Sans KR"],t.s)
 B.Bt=new A.kG("en",null,"US")
 B.fX=s([B.Bt],t.as)
-B.jW=s([0,41,61,101,131,181,251,301,360],t.n)
+B.jX=s([0,41,61,101,131,181,251,301,360],t.n)
 B.N9=new A.ij(0,0)
 B.Ne=new A.ij(1,0.05)
 B.Nc=new A.ij(3,0.08)
 B.Nd=new A.ij(6,0.11)
 B.Nb=new A.ij(8,0.12)
 B.Na=new A.ij(12,0.14)
-B.jX=s([B.N9,B.Ne,B.Nc,B.Nd,B.Nb,B.Na],A.aa("v<ij>"))
-B.jY=s([0,21,51,121,151,191,271,321,360],t.n)
-B.k_=s(["assets/resim1.jpg","assets/resim2.jpg","assets/resim3.jpg","assets/resim4.jpeg","assets/resim5.jpg"],t.s)
+B.jY=s([B.N9,B.Ne,B.Nc,B.Nd,B.Nb,B.Na],A.aa("v<ij>"))
+B.jZ=s([0,21,51,121,151,191,271,321,360],t.n)
 B.uE=new A.tV(0,"left")
 B.uF=new A.tV(1,"right")
 B.AC=s([B.uE,B.uF],A.aa("v<tV>"))
@@ -62337,9 +62337,9 @@ B.fY=s(["Noto Sans TC"],t.s)
 B.AK=s(["Noto Sans HK","Noto Sans TC"],t.s)
 B.A6=s(["Noto Sans JP"],t.s)
 B.zA=s(["Noto Sans KR"],t.s)
-B.jZ=s(["Noto Sans SC"],t.s)
+B.k_=s(["Noto Sans SC"],t.s)
 B.Bo=s(["Noto Sans SC","Noto Sans TC"],t.s)
-B.e1=new A.bg(B.DI,[B.fY,B.fY,B.fY,B.AK,B.A6,B.zA,B.jZ,B.jZ,B.Bo],t.mJ)
+B.e1=new A.bg(B.DI,[B.fY,B.fY,B.fY,B.AK,B.A6,B.zA,B.k_,B.k_,B.Bo],t.mJ)
 B.DE={Abort:0,Again:1,AltLeft:2,AltRight:3,ArrowDown:4,ArrowLeft:5,ArrowRight:6,ArrowUp:7,AudioVolumeDown:8,AudioVolumeMute:9,AudioVolumeUp:10,Backquote:11,Backslash:12,Backspace:13,BracketLeft:14,BracketRight:15,BrightnessDown:16,BrightnessUp:17,BrowserBack:18,BrowserFavorites:19,BrowserForward:20,BrowserHome:21,BrowserRefresh:22,BrowserSearch:23,BrowserStop:24,CapsLock:25,Comma:26,ContextMenu:27,ControlLeft:28,ControlRight:29,Convert:30,Copy:31,Cut:32,Delete:33,Digit0:34,Digit1:35,Digit2:36,Digit3:37,Digit4:38,Digit5:39,Digit6:40,Digit7:41,Digit8:42,Digit9:43,DisplayToggleIntExt:44,Eject:45,End:46,Enter:47,Equal:48,Escape:49,Esc:50,F1:51,F10:52,F11:53,F12:54,F13:55,F14:56,F15:57,F16:58,F17:59,F18:60,F19:61,F2:62,F20:63,F21:64,F22:65,F23:66,F24:67,F3:68,F4:69,F5:70,F6:71,F7:72,F8:73,F9:74,Find:75,Fn:76,FnLock:77,GameButton1:78,GameButton10:79,GameButton11:80,GameButton12:81,GameButton13:82,GameButton14:83,GameButton15:84,GameButton16:85,GameButton2:86,GameButton3:87,GameButton4:88,GameButton5:89,GameButton6:90,GameButton7:91,GameButton8:92,GameButton9:93,GameButtonA:94,GameButtonB:95,GameButtonC:96,GameButtonLeft1:97,GameButtonLeft2:98,GameButtonMode:99,GameButtonRight1:100,GameButtonRight2:101,GameButtonSelect:102,GameButtonStart:103,GameButtonThumbLeft:104,GameButtonThumbRight:105,GameButtonX:106,GameButtonY:107,GameButtonZ:108,Help:109,Home:110,Hyper:111,Insert:112,IntlBackslash:113,IntlRo:114,IntlYen:115,KanaMode:116,KeyA:117,KeyB:118,KeyC:119,KeyD:120,KeyE:121,KeyF:122,KeyG:123,KeyH:124,KeyI:125,KeyJ:126,KeyK:127,KeyL:128,KeyM:129,KeyN:130,KeyO:131,KeyP:132,KeyQ:133,KeyR:134,KeyS:135,KeyT:136,KeyU:137,KeyV:138,KeyW:139,KeyX:140,KeyY:141,KeyZ:142,KeyboardLayoutSelect:143,Lang1:144,Lang2:145,Lang3:146,Lang4:147,Lang5:148,LaunchApp1:149,LaunchApp2:150,LaunchAssistant:151,LaunchControlPanel:152,LaunchMail:153,LaunchScreenSaver:154,MailForward:155,MailReply:156,MailSend:157,MediaFastForward:158,MediaPause:159,MediaPlay:160,MediaPlayPause:161,MediaRecord:162,MediaRewind:163,MediaSelect:164,MediaStop:165,MediaTrackNext:166,MediaTrackPrevious:167,MetaLeft:168,MetaRight:169,MicrophoneMuteToggle:170,Minus:171,NonConvert:172,NumLock:173,Numpad0:174,Numpad1:175,Numpad2:176,Numpad3:177,Numpad4:178,Numpad5:179,Numpad6:180,Numpad7:181,Numpad8:182,Numpad9:183,NumpadAdd:184,NumpadBackspace:185,NumpadClear:186,NumpadClearEntry:187,NumpadComma:188,NumpadDecimal:189,NumpadDivide:190,NumpadEnter:191,NumpadEqual:192,NumpadMemoryAdd:193,NumpadMemoryClear:194,NumpadMemoryRecall:195,NumpadMemoryStore:196,NumpadMemorySubtract:197,NumpadMultiply:198,NumpadParenLeft:199,NumpadParenRight:200,NumpadSubtract:201,Open:202,PageDown:203,PageUp:204,Paste:205,Pause:206,Period:207,Power:208,PrintScreen:209,PrivacyScreenToggle:210,Props:211,Quote:212,Resume:213,ScrollLock:214,Select:215,SelectTask:216,Semicolon:217,ShiftLeft:218,ShiftRight:219,ShowAllWindows:220,Slash:221,Sleep:222,Space:223,Super:224,Suspend:225,Tab:226,Turbo:227,Undo:228,WakeUp:229,ZoomToggle:230}
 B.rY=new A.h(458907)
 B.rE=new A.h(458873)
